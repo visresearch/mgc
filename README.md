@@ -152,6 +152,19 @@ This project is under the CC-BY-NC 4.0 license. See [LICENSE](LICENSE) for detai
 ### Citation
 
 ```bibtex
+@article{shen2025multi,
+    author  = {Shen, Chengchao and Chen, Jianzhong and Wang, Jianxin},
+    title   = {Multi-Grained Contrast for Data-Efficient Unsupervised Representation Learning},
+    journal = {Pattern Recognition},
+    volume = {165},
+    pages = {111655},
+    year = {2025},
+}
+```
+
+
+
+```bibtex
 @article{shen2024multi,
   author  = {Shen, Chengchao and Chen, Jianzhong and Wang, Jianxin},
   title   = {Multi-Grained Contrast for Data-Efficient Unsupervised Representation Learning},
